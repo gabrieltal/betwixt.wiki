@@ -19,5 +19,7 @@ Betwixt, a Medium clone, is a online publishing platform that allows users to cr
 ## 7. Likes
 * Like other user's stories
 ## Bonus: Topics/categories
+* Give stories tags/categories and allow them to be sorted/displayed to users based on their category
 ## Bonus: Bookmarks
+* Allow users to bookmark stories for them to view/read later
 ## 

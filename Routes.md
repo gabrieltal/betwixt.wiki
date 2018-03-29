@@ -1,9 +1,8 @@
 # Routes
 
-***
 ## HTML
 * `GET / StaticPagesController#root`
-***
+
 ## API Endpoints
 
 ### users
@@ -34,7 +33,7 @@
 * `DELETE /api/follows` - unfollows a user
 
 ***
-Frontend Routes
+## Frontend Routes
 * `/login`
 * `/signup`
 * `/feed` - story feed, homepage

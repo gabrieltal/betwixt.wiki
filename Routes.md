@@ -30,7 +30,6 @@
 * `POST /api/users/:id/follows` - follows a user
 * `DELETE /api/follows` - unfollows a user
 
-***
 ## Frontend Routes
 * `/login`
 * `/signup`

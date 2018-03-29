@@ -2,7 +2,9 @@
 Betwixt, a Medium clone, is a online publishing platform that allows users to create and publicly share stories, ideas, and discuss their perspectives on subjects.
 
 ## 1. Hosting on Heroku
+* TBD
 ## 2. A production README
+* TBD
 ## 3. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site

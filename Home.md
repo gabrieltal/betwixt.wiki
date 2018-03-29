@@ -1,6 +1,6 @@
 Welcome to the betwixt wiki!
 
-#Betwixt Proposal!
+## Betwixt Proposal!
 
 [Betwixt Heroku]() (not here yet :scream:)
 

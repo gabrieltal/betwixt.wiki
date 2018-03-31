@@ -1,4 +1,4 @@
-`{
+{
     entities: {
         stories: {
             1: {
@@ -10,4 +10,4 @@
                 image_url: "www.google.com/images/cats/23"
             },
 
-}`
+}

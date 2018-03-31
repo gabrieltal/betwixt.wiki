@@ -1,16 +1,13 @@
 # **Betwxit Component Hierarchy with Wireframes**
 
-### **Functional Component Hierarchy**
-
+## **Functional Component Hierarchy**
 * `Root`
     * `App`
         * `NavBar`
         * `MainPage`
             * This will hold all other components
 
-### **NavBar**
-
-
+## **NavBar**
 * `NavBar`
     * Components:
         * NavBarContainer

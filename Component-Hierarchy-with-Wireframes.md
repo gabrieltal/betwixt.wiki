@@ -16,9 +16,7 @@
             * State: `session[currentUser]`
 
 
-### Session
-
-
+## Session
 * `SessionFormContainer` + `SessionForm`
     * Route: `/#/signin` and `/#/signup`
     * State: `errors.login`
@@ -26,9 +24,7 @@
 
 ![Session Form](https://github.com/gabrieltal/betwixt/blob/master/docs/wireframes/session.png)
 
-### Stories
-
-
+## Stories
 * `StoryIndexContainer` + `StoryIndex`
     * Route: `/#`
     * State: `stories` and `users`

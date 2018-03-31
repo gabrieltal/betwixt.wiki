@@ -10,4 +10,6 @@
                     likes: 10000,
                     image_url: "www.google.com/images/cats/23"
                 },
+            }
+        }
     }

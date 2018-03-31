@@ -46,3 +46,18 @@
             * Route: `/#/stories/:storyId/comments
             * State: comments
 ![Story Show](https://github.com/gabrieltal/betwixt/blob/master/docs/wireframes/story_show.png)
+
+## Story New/Edit
+* `StoryFormContainer` + `StoryForm`
+    * Route: `/#/stories/new`, `/#/stories/edit`
+    * State: `errors.post_form`
+![Create Story](https://github.com/gabrieltal/betwixt/blob/master/docs/wireframes/story_create.png)
+
+## User Show
+* UserProfileContainer
+    * Route: `/#/users/:userId`
+    * State: `users[:id]` and `stories[:id]`
+    * Components (All users Storys, Comments and Liked Stories):
+        * `StoryIndexContainer` 
+        * `CommentsIndexContainer`
+![User Show](https://github.com/gabrieltal/betwixt/blob/master/docs/wireframes/user_show.png)

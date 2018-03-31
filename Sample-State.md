@@ -1,5 +1,5 @@
-{  
-       entities: {
+{
+ entities: {
 
         stories: {
             1: {

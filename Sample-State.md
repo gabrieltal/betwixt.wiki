@@ -9,7 +9,7 @@
                  followers: [2, 3, 4, 5],
                  following: [3, 5, 6],
                  authored_stories: [12, 1, 3]
-                 
+                 likes: [2, 3, 4]
              }
           }
           stories: {

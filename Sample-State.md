@@ -33,6 +33,17 @@
              }
           }
        },
+       ui: {
+          loading: true/false
+       },
        session: {
+          id: 21,
+          username: "nice_guy",
+          image_url: "https://google.com/images/cute%doggie"
+       },
+       errors: {
+          login: ["Incorrect username/password combination"],
+          post_form: ["Title/body cannot be blank"],
+          comment_form: ["Body cannot be blank"]
        }
     }

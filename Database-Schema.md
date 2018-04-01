@@ -39,4 +39,16 @@
 |------------------|-----------|--------------------------------------------|
 | id               | integer   | not null, primary key                      |
 | follower_id      | integer   | not null, (foreign key - users), indexed   |
-| following_id       | integer   | not null, (foreign key - users), indexed   |
+| following_id     | integer   | not null, (foreign key - users), indexed   |
+
+## bonus: tags
+| column name      | data type | details                                     |
+|------------------|-----------|---------------------------------------------|
+| tag              | string    | not null                                    |
+
+## bonus: tagging
+| column name      | data type | details                                     |
+|------------------|-----------|---------------------------------------------|
+| id               | integer   | not null, primary key                       |
+| story_id         | integer   | not null, (foreign key - stories), indexed  |
+| tag_id           | integer   | not null, (foreign key - tags), indexed     |

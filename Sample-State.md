@@ -1,6 +1,17 @@
 
     {   
        entities: {
+          users: {
+             21: {
+                 id: 21,
+                 username: "nice_guy",
+                 image_url: "www.google.com/images/cute%doggie",
+                 followers: [2, 3, 4, 5],
+                 following: [3, 5, 6],
+                 authored_stories: [12, 1, 3]
+                 
+             }
+          }
           stories: {
              1: {
                 id: 1,

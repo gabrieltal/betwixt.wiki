@@ -4,7 +4,7 @@
           stories: {
              1: {
                 id: 1,
-                userId: 21,
+                authorId: 21,
                 title: "What coders do!",
                 body: "I cry, I code, I conquer",
                 likes: 10000,
@@ -14,8 +14,8 @@
              },
              2: {
                 id: 2,
-                userId: 11,
-                title: "What writersrs do!",
+                authorId: 11,
+                title: "What writers do!",
                 body: "I cry, I write, I conquer",
                 likes: 200,
                 image_url: "www.google.com/images/cats/23"

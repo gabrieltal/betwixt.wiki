@@ -39,6 +39,4 @@
 |------------------|-----------|--------------------------------------------|
 | id               | integer   | not null, primary key                      |
 | follower_id      | integer   | not null, (foreign key - users), indexed   |
-| subject_id       | integer   | not null, (foreign key - users), indexed   |
-
-`NB: subject_id is the person being followed, only word I could think of is followee but I didn't want to confuse myself while coding since follower_id and followee_id would only be differentiated by one letter. So I landed on subject_id`
+| following_id       | integer   | not null, (foreign key - users), indexed   |

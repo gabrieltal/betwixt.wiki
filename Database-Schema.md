@@ -15,6 +15,6 @@
 | title            | string    | not null                                   |
 | image_url        | string    |                                            |
 | author_id        | integer   | not null(foreign key - users), indexed     |
-| created_at       | datetime  | not null                                   |
+| upload_date      | datetime  | not null                                   |
  
 ## comments 

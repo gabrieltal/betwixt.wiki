@@ -53,8 +53,7 @@
           imageUrl: "https://google.com/images/cute%doggie"
        },
        errors: {
-          login: ["Incorrect username/password combination"],
-          postForm: ["Title/body cannot be blank"],
-          commentForm: ["Body cannot be blank"]
+          session: ["Incorrect username/password combination"],
+          form: ["Title/body cannot be blank"]
        }
     }

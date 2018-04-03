@@ -1,5 +1,5 @@
 # MVP List
-Betwixt, a Medium clone, is a online publishing platform that allows users to create and publicly share stories, ideas, and discuss their perspectives on subjects.
+Betwixt, a Medium clone, is an online publishing platform that allows users to create and publicly share user created stories, blog posts, ideas, and/or discuss their perspectives on subjects.
 
 ## 1. Hosting on Heroku
 ## 2. A production README

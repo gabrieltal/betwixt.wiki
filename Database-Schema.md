@@ -5,6 +5,8 @@
  | id              | integer   | not null, primary key          |
  | username        | string    | not null, indexed, unique      |
  | image_url       | string    |                      |
+ | bio             | string    |                      |
+ | created_at      | date      |                      |
  | password_digest | string    | not null                       |
  | session_token   | string    | not null, indexed              |
 
